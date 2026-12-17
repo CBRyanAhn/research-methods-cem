@@ -195,7 +195,8 @@ AI-USE NOTE (not counted; 5 lines at most)
 ## 7. Downloads {#downloads}
 
 - **Proposal template (HWP)** — [Final_Proposal_Template.hwp](Final_Proposal_Template.hwp). This is a national-research-foundation-style proposal form with a five-page limit on its sections 1–6, and the same exclusions as this course (references, and the cover and supporting material, do not count). It was written for the NRF's 2025 *doctoral* student grant, so its wording refers to a doctoral thesis and an advising professor; read those as "your proposed study" and your advisor. Opening it needs Hancom Office (한글) or the free Hancom Viewer. If you would rather not use it, the skeleton in §6 gives you the same five pages in the order the rubric scores them.
-- **Peer review form** — [English](Final_Proposal_Peer_Review_Form_EN.docx) · [한국어](Final_Proposal_Peer_Review_Form_KO.docx). Same form in both languages; write the review in whichever language you think more clearly in.
+- **Peer review form** — [English](Final_Proposal_Peer_Review_Form_EN.docx) · [한국어](Final_Proposal_Peer_Review_Form_KO.docx). One per proposal, written by each reviewer **before** the panel. Same form in both languages; write the review in whichever language you think more clearly in.
+- **Panel review form** — [English](Final_Proposal_Panel_Review_Form_EN.docx) · [한국어](Final_Proposal_Panel_Review_Form_KO.docx). One per proposal, written by that proposal's lead reviewer **after** the panel has discussed it. Only lead reviewers fill this in; see [§8](#panels).
 
 **Whichever format you use, you are graded on [§7.3](../syllabus.qmd#proposal-rubric-100-pts), not on the template.** If you use the HWP form, this is how its sections line up with the rubric:
 
@@ -218,7 +219,30 @@ The twelve of you are split into two groups of six, and each panel reviews and d
 2. **Before the session, write a review of each of the six proposals your panel has.** Use the form above. It has four parts: (1) a summary of the research objective, (2) strengths and weaknesses for theoretical contribution, (3) strengths and weaknesses for practical significance, and (4) an overall evaluation on a five-point scale — Excellent, Very good, Good, Fair, Poor.
 3. **250 words per review, maximum.** Six reviews written between Monday and Wednesday is real work, and the cap exists so that the work goes into judgement rather than into length. Write the strengths and weaknesses as short paragraphs rather than bullet fragments, and spend the words on the one or two things that would most change the proposal: point to a section, and say what would fix it. A review that spends 250 words summarizing the proposal back to its author has said nothing.
 4. **Bring your reviews to the panel.** The discussion works from them, so a review you did not write is a discussion you cannot join.
-5. The review criteria are the ones in [§7.3](../syllabus.qmd#proposal-rubric-100-pts) and the referee-report standards in §7.4 of [How the course works](../syllabus.qmd).
+5. **Each proposal has a lead reviewer (주심).** Your panel holds six proposals and has six reviewers, so expect to lead exactly one. Who leads which is posted on ETL.
+6. **After the panel has discussed a proposal, its lead reviewer writes the [panel review form](#downloads)** — one per proposal. It is not a sixth individual review: it records what the panel concluded once the six individual readings had been argued out, and it carries the panel's overall recommendation.
+7. The review criteria are the ones in [§7.3](../syllabus.qmd#proposal-rubric-100-pts) and the referee-report standards in §7.4 of [How the course works](../syllabus.qmd).
+
+### What the lead reviewer writes
+
+The panel review form follows the same four sections as your own review, with one difference: **the overall evaluation is replaced by a recommendation with three options.**
+
+| | The panel's recommendation means |
+|---|---|
+| **Funding recommended** | The panel would fund this as it stands. The question is answerable by the design, and the main threats to validity are identified and handled. |
+| **Conditional recommendation** | The panel would fund it once specific conditions are met. Each condition is listed and numbered. A condition nobody could check is not a condition. |
+| **Not recommended** | The panel would not fund it in this form. The problem is in the framing or the design, not in the writing. |
+
+Two things about writing it.
+
+- **Record the disagreement.** If three reviewers thought the design was sound and three thought the sample could not support the claim, write both; do not average them into "some concerns". A synthesis that hides where the panel split is less useful to the author than either half of it.
+- **Write what the panel concluded, not what you concluded.** If your own reading lost the argument, the form still carries the panel's position. You can note your dissent as a dissent — that is honest — but the recommendation is the panel's.
+
+::: {.callout-note}
+## The recommendation is not your grade
+
+This is grant-panel language, and it is deliberate: it is the judgement your proposals will actually face. But "not recommended" is not an F. Your 25% comes from the rubric in [§7.3](../syllabus.qmd#proposal-rubric-100-pts), scored by the instructor on the document you submitted. The panel's recommendation is evidence the instructor reads alongside it, and it is written to the author — the point is to find out, now and cheaply, what a panel does with your framing.
+:::
 
 Time per proposal and how the two panels run on the day will be posted on the [Week 16](../schedule.qmd) page.
 

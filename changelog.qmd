@@ -4,6 +4,25 @@ title: "What changed"
 
 Newest first. Anything that moves a date or a deadline is also announced on ETL.
 
+## 2026-12-17 — Panel review form, and what the panel recommends
+
+**New download: the [panel review form](handouts/final-proposal-guide.qmd#downloads)**, in [English](handouts/Final_Proposal_Panel_Review_Form_EN.docx) and [한국어](handouts/Final_Proposal_Panel_Review_Form_KO.docx). It is for today's session, so read this before you come.
+
+**This is not a seventh review.** The six peer review forms you wrote before the panel stay as they are. The panel review form is written **after** a proposal has been discussed, by that proposal's **lead reviewer (주심)**, and it records what the panel concluded once the six individual readings had been argued out. One form per proposal. Your panel has six proposals and six reviewers, so expect to lead exactly one; who leads which is on ETL. Submit to ETL after the session.
+
+**The overall evaluation is replaced by a recommendation, with three options** instead of the five-point scale on your own form:
+
+- **Funding recommended** — the panel would fund it as it stands.
+- **Conditional recommendation** — the panel would fund it once specific, named conditions are met. List them, numbered.
+- **Not recommended** — the panel would not fund it in this form; the problem is in the framing or the design, not the writing.
+
+Two instructions for lead reviewers, both in the handout: **record where the panel split** instead of averaging it into "some concerns", and **write the panel's conclusion rather than your own** — note your dissent as a dissent if your reading lost the argument.
+
+**"Not recommended" is not an F.** The three options are grant-panel language on purpose, because that is the judgement these proposals will face outside this room. Your 25% still comes from the rubric in §7.3, scored on the document you submitted. The recommendation goes to the author and is read by the instructor alongside the proposal.
+
+Still to be posted on ETL: the lead-reviewer assignments and the deadline for submitting the completed panel forms.
+
+
 ## 2026-11-24 — Final proposal: due Sunday 12/13, five pages, two panels
 
 **The final proposal is now due Sunday 12/13 at 24:00**, not at the end of Week 15 (12/10). **It is five pages, references excluded**, not 8–10. It is still graded on the proposal rubric (§7.3), which has not changed.
